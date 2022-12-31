@@ -9,7 +9,7 @@ iDoReMi is a  simple piano which is suitable for children and beginners. The eas
 
 If you have any suggestions, I will try my best to do appropriate modification within my ability.
 
-Your DoReMi是一個簡易型的彩色小鋼琴,適合兒童及初學者學習使用。主要特色為操作簡單及聲音清脆好聽,歡迎大家來下載使用.如有任何建議,在能力範圍內,也會竭盡來做適當的修正。小鋼琴主要功能及特色如下:
+iDoReMi是一個簡易型的彩色小鋼琴,適合兒童及初學者學習使用。主要特色為操作簡單及聲音清脆好聽,歡迎大家來下載使用.如有任何建議,在能力範圍內,也會竭盡來做適當的修正。小鋼琴主要功能及特色如下:
 
 - 彩色鋼琴鍵盤
 - 鋼琴聽力測驗
